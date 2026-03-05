@@ -1,0 +1,486 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\amolj\\source\\repos\\student management system\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|c:\\users\\amolj\\source\\repos\\student management system\\student management system\\register.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|solutionrelative:student management system\\register.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\register.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|solutionrelative:student management system\\register.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|solutionrelative:student management system\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|solutionrelative:student management system\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|solutionrelative:student management system\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\attendance.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|solutionrelative:student management system\\attendance.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\coursemanagement.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|solutionrelative:student management system\\coursemanagement.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|solutionrelative:student management system\\dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|solutionrelative:student management system\\dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\coursemanagement.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|solutionrelative:student management system\\coursemanagement.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\attendance.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|solutionrelative:student management system\\attendance.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\site.master.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|solutionrelative:student management system\\site.master.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\profile.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|solutionrelative:student management system\\profile.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|solutionrelative:student management system\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\web.debug.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|solutionrelative:student management system\\web.debug.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|solutionrelative:student management system\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\site.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|solutionrelative:student management system\\site.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|solutionrelative:student management system\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\profile.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|solutionrelative:student management system\\profile.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\myattendance.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|solutionrelative:student management system\\myattendance.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\myattendance.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|solutionrelative:student management system\\myattendance.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\studentdashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|solutionrelative:student management system\\studentdashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\studentdashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|solutionrelative:student management system\\studentdashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\teachermanagement.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|solutionrelative:student management system\\teachermanagement.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\teachermanagement.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|solutionrelative:student management system\\teachermanagement.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\studentmanagement.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|solutionrelative:student management system\\studentmanagement.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\studentmanagement.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|solutionrelative:student management system\\studentmanagement.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\login.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|solutionrelative:student management system\\login.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4235AD3-EFCA-4925-B8AA-0D2DE39737D0}|student management system\\student management system.csproj|solutionrelative:student management system\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Attendance.aspx",
+              "DocumentMoniker": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\Attendance.aspx",
+              "RelativeDocumentMoniker": "student management system\\Attendance.aspx",
+              "ToolTip": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\Attendance.aspx",
+              "RelativeToolTip": "student management system\\Attendance.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-04T18:14:15.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\Default.aspx",
+              "RelativeDocumentMoniker": "student management system\\Default.aspx",
+              "ToolTip": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\Default.aspx",
+              "RelativeToolTip": "student management system\\Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-04T18:53:19.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.aspx",
+              "DocumentMoniker": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\Login.aspx",
+              "RelativeDocumentMoniker": "student management system\\Login.aspx",
+              "ToolTip": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\Login.aspx",
+              "RelativeToolTip": "student management system\\Login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-04T16:09:17.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Login.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\Login.aspx.cs",
+              "RelativeDocumentMoniker": "student management system\\Login.aspx.cs",
+              "ToolTip": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\Login.aspx.cs",
+              "RelativeToolTip": "student management system\\Login.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T16:09:54.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Register.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\Register.aspx.cs",
+              "RelativeDocumentMoniker": "student management system\\Register.aspx.cs",
+              "ToolTip": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\Register.aspx.cs",
+              "RelativeToolTip": "student management system\\Register.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T17:14:41.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Register.aspx",
+              "DocumentMoniker": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\Register.aspx",
+              "RelativeDocumentMoniker": "student management system\\Register.aspx",
+              "ToolTip": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\Register.aspx",
+              "RelativeToolTip": "student management system\\Register.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-04T17:14:03.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CourseManagement.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\CourseManagement.aspx.cs",
+              "RelativeDocumentMoniker": "student management system\\CourseManagement.aspx.cs",
+              "ToolTip": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\CourseManagement.aspx.cs",
+              "RelativeToolTip": "student management system\\CourseManagement.aspx.cs",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAqwLEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T18:04:02.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Dashboard.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\Dashboard.aspx.cs",
+              "RelativeDocumentMoniker": "student management system\\Dashboard.aspx.cs",
+              "ToolTip": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\Dashboard.aspx.cs",
+              "RelativeToolTip": "student management system\\Dashboard.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T17:38:50.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Dashboard.aspx",
+              "DocumentMoniker": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\Dashboard.aspx",
+              "RelativeDocumentMoniker": "student management system\\Dashboard.aspx",
+              "ToolTip": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\Dashboard.aspx",
+              "RelativeToolTip": "student management system\\Dashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-04T17:38:16.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CourseManagement.aspx",
+              "DocumentMoniker": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\CourseManagement.aspx",
+              "RelativeDocumentMoniker": "student management system\\CourseManagement.aspx",
+              "ToolTip": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\CourseManagement.aspx",
+              "RelativeToolTip": "student management system\\CourseManagement.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-04T18:01:40.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Attendance.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\Attendance.aspx.cs",
+              "RelativeDocumentMoniker": "student management system\\Attendance.aspx.cs",
+              "ToolTip": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\Attendance.aspx.cs",
+              "RelativeToolTip": "student management system\\Attendance.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGcBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T18:16:16.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Site.Master.designer.cs",
+              "DocumentMoniker": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\Site.Master.designer.cs",
+              "RelativeDocumentMoniker": "student management system\\Site.Master.designer.cs",
+              "ToolTip": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\Site.Master.designer.cs",
+              "RelativeToolTip": "student management system\\Site.Master.designer.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAmwEoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T18:47:52.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Profile.aspx",
+              "DocumentMoniker": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\Profile.aspx",
+              "RelativeDocumentMoniker": "student management system\\Profile.aspx",
+              "ToolTip": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\Profile.aspx",
+              "RelativeToolTip": "student management system\\Profile.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-04T18:31:16.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\Web.config",
+              "RelativeDocumentMoniker": "student management system\\Web.config",
+              "ToolTip": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\Web.config",
+              "RelativeToolTip": "student management system\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-03-04T15:55:50.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Web.Debug.config",
+              "DocumentMoniker": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\Web.Debug.config",
+              "RelativeDocumentMoniker": "student management system\\Web.Debug.config",
+              "ToolTip": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\Web.Debug.config",
+              "RelativeToolTip": "student management system\\Web.Debug.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-03-04T19:03:10.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Default.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\Default.aspx.cs",
+              "RelativeDocumentMoniker": "student management system\\Default.aspx.cs",
+              "ToolTip": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\Default.aspx.cs",
+              "RelativeToolTip": "student management system\\Default.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T18:54:24.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Profile.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\Profile.aspx.cs",
+              "RelativeDocumentMoniker": "student management system\\Profile.aspx.cs",
+              "ToolTip": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\Profile.aspx.cs",
+              "RelativeToolTip": "student management system\\Profile.aspx.cs",
+              "ViewState": "AgIAALMAAAAAAAAAAAAUwMQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T18:32:17.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Site.Master",
+              "DocumentMoniker": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\Site.Master",
+              "RelativeDocumentMoniker": "student management system\\Site.Master",
+              "ToolTip": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\Site.Master",
+              "RelativeToolTip": "student management system\\Site.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-04T17:35:29.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Site.Master.cs",
+              "DocumentMoniker": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\Site.Master.cs",
+              "RelativeDocumentMoniker": "student management system\\Site.Master.cs",
+              "ToolTip": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\Site.Master.cs",
+              "RelativeToolTip": "student management system\\Site.Master.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAQwEAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T17:36:14.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MyAttendance.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\MyAttendance.aspx.cs",
+              "RelativeDocumentMoniker": "student management system\\MyAttendance.aspx.cs",
+              "ToolTip": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\MyAttendance.aspx.cs",
+              "RelativeToolTip": "student management system\\MyAttendance.aspx.cs",
+              "ViewState": "AgIAAKsAAAAAAAAAAAAmwMYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T18:23:36.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MyAttendance.aspx",
+              "DocumentMoniker": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\MyAttendance.aspx",
+              "RelativeDocumentMoniker": "student management system\\MyAttendance.aspx",
+              "ToolTip": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\MyAttendance.aspx",
+              "RelativeToolTip": "student management system\\MyAttendance.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-04T18:21:45.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "StudentDashboard.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\StudentDashboard.aspx.cs",
+              "RelativeDocumentMoniker": "student management system\\StudentDashboard.aspx.cs",
+              "ToolTip": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\StudentDashboard.aspx.cs",
+              "RelativeToolTip": "student management system\\StudentDashboard.aspx.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAiwLUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T18:20:22.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "StudentDashboard.aspx",
+              "DocumentMoniker": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\StudentDashboard.aspx",
+              "RelativeDocumentMoniker": "student management system\\StudentDashboard.aspx",
+              "ToolTip": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\StudentDashboard.aspx",
+              "RelativeToolTip": "student management system\\StudentDashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-04T18:18:36.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "TeacherManagement.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\TeacherManagement.aspx.cs",
+              "RelativeDocumentMoniker": "student management system\\TeacherManagement.aspx.cs",
+              "ToolTip": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\TeacherManagement.aspx.cs",
+              "RelativeToolTip": "student management system\\TeacherManagement.aspx.cs",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAmwLUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T18:11:55.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "TeacherManagement.aspx",
+              "DocumentMoniker": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\TeacherManagement.aspx",
+              "RelativeDocumentMoniker": "student management system\\TeacherManagement.aspx",
+              "ToolTip": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\TeacherManagement.aspx",
+              "RelativeToolTip": "student management system\\TeacherManagement.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-04T18:10:21.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "StudentManagement.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\StudentManagement.aspx.cs",
+              "RelativeDocumentMoniker": "student management system\\StudentManagement.aspx.cs",
+              "ToolTip": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\StudentManagement.aspx.cs",
+              "RelativeToolTip": "student management system\\StudentManagement.aspx.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAADcBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T17:56:59.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "StudentManagement.aspx",
+              "DocumentMoniker": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\StudentManagement.aspx",
+              "RelativeDocumentMoniker": "student management system\\StudentManagement.aspx",
+              "ToolTip": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\StudentManagement.aspx",
+              "RelativeToolTip": "student management system\\StudentManagement.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-04T17:53:23.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Login.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\Login.aspx.designer.cs",
+              "RelativeDocumentMoniker": "student management system\\Login.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\Login.aspx.designer.cs",
+              "RelativeToolTip": "student management system\\Login.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAUwFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T17:03:43.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "DBHelper.cs",
+              "DocumentMoniker": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\DBHelper.cs",
+              "RelativeDocumentMoniker": "student management system\\DBHelper.cs",
+              "ToolTip": "C:\\Users\\amolj\\source\\repos\\student management system\\student management system\\DBHelper.cs",
+              "RelativeToolTip": "student management system\\DBHelper.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAmwFIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T16:54:32.553Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
